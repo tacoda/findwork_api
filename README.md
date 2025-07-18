@@ -24,7 +24,7 @@ gem install UPDATE_WITH_YOUR_GEM_NAME_IMMEDIATELY_AFTER_RELEASE_TO_RUBYGEMS_ORG
 
 ```ruby
 client = FindworkApi::Client.new(api_key: ENV["FINDWORK_API_KEY"])
-jobs = client.jobs
+jobs = client.jobs.list
 jobs.first.name
 ```
 

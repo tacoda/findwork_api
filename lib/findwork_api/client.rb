@@ -19,5 +19,9 @@ module FindworkApi
         conn.adapter adapter
       end
     end
+
+    def jobs
+      JobsResource.new(self)
+    end
   end
 end
