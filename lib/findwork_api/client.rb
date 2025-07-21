@@ -23,5 +23,9 @@ module FindworkApi
     def jobs
       JobsResource.new(self)
     end
+
+    def users
+      UsersResource.new(self)
+    end
   end
 end
