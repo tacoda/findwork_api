@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "test@example.com"
+    }
+  ],
+  "meta": {
+    "total": 1,
+    "links": {
+      "next": "nextid",
+      "prev": "previd"
+    }
+  }
+}

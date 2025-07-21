@@ -22,7 +22,7 @@ module FindworkApi
       handle_response(client.connection.patch(url, body, default_headers.merge(headers)))
     end
 
-    def delete_request(url, params:, headers: {})
+    def delete_request(url, params: {}, headers: {})
       handle_response(client.connection.delete(url, params, default_headers.merge(headers)))
     end
 
@@ -31,7 +31,7 @@ module FindworkApi
     end
 
     def handle_response(response)
-      message = response.body["error"]
+      message = (response.body || {})["error"]
 
       case response.status
       when 400
