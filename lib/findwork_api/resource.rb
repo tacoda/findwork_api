@@ -10,22 +10,6 @@ module FindworkApi
       handle_response(client.connection.get(url, params, default_headers.merge(headers)))
     end
 
-    def post_request(url, body:, headers: {})
-      handle_response(client.connection.post(url, body, default_headers.merge(headers)))
-    end
-
-    def put_request(url, body:, headers: {})
-      handle_response(client.connection.put(url, body, default_headers.merge(headers)))
-    end
-
-    def patch_request(url, body:, headers: {})
-      handle_response(client.connection.patch(url, body, default_headers.merge(headers)))
-    end
-
-    def delete_request(url, params: {}, headers: {})
-      handle_response(client.connection.delete(url, params, default_headers.merge(headers)))
-    end
-
     def default_headers
       { Authorization: "Token #{client.api_key}" }
     end
